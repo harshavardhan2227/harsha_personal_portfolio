@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsha Vardhan — Developer Portfolio</title>
+  <meta name="description" content="Full-Stack Developer & ML Engineer — Harsha Vardhan Moguloju">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scanlines overlay -->
+  <div class="scanlines"></div>
+  <!-- Noise -->
+  <div class="noise"></div>
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">HV<span class="accent">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about" data-num="01">about</a></li>
+        <li><a href="#experience" data-num="02">experience</a></li>
+        <li><a href="#projects" data-num="03">projects</a></li>
+        <li><a href="#certifications" data-num="04">certs</a></li>
+        <li><a href="#contact" data-num="05">contact</a></li>
+      </ul>
+      <a href="Resume.pdf" target="_blank" class="nav-resume">resume ↗</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">about</a>
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#certifications">certs</a>
+      <a href="#contact">contact</a>
+      <a href="Resume.pdf" target="_blank" class="mobile-resume">download resume ↗</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="grid-lines"></div>
+      <div class="glow-orb orb-1"></div>
+      <div class="glow-orb orb-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="status-dot"></span>
+        <span class="status-text">available for opportunities</span>
+        <span class="status-ping"></span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line">Moguloju</span>
+        <span class="name-line">Harsha <em>Vardhan</em></span>
+      </h1>
+      <div class="hero-role-wrap">
+        <span class="role-prefix">//</span>
+        <span class="hero-role">Full-Stack Dev</span>
+        <span class="role-sep">×</span>
+        <span class="hero-role">ML Engineer</span>
+      </div>
+      <p class="hero-bio">
+        CS undergrad at SR University (GPA 9.25) building AI-powered systems that actually ship.
+        From Infosys Springboard internship to solo projects — I turn ideas into deployed products.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">
+          <span>view work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="Resume.pdf" target="_blank" class="btn-ghost">résumé ↗</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-n" data-target="4">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-l">Projects</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-n">9.25</span>
+          <span class="stat-l">GPA / 10</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-n" data-target="4">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-l">Certifications</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-terminal">
+      <div class="term-bar">
+        <div class="term-dots">
+          <span class="tdot red"></span>
+          <span class="tdot yellow"></span>
+          <span class="tdot green"></span>
+        </div>
+        <span class="term-title">harsha@portfolio:~$</span>
+      </div>
+      <div class="term-body" id="termBody"></div>
+    </div>
+    <div class="scroll-cue">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section-wrap">
+      <div class="section-label">
+        <span class="label-num">01</span>
+        <span class="label-text">about</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2>Building at the intersection of <mark>AI</mark> and <mark>the web</mark></h2>
+          <p>I'm a final-year CSE student at SR University, Hyderabad, obsessed with building things that live in production — not just Jupyter notebooks.</p>
+          <p>Through the <strong>Infosys Springboard 6.0</strong> internship, I built <strong>EcoPackAI</strong> — an end-to-end ML packaging recommendation platform trained on 600+ materials and 15,000 shipping orders, deployed with CI/CD.</p>
+          <p>Outside that, I independently ship projects: an AI Career Coach with Gemini Pro, a luxury carpentry portfolio that got a real business its first clients, and ML models on clinical datasets.</p>
+        </div>
+        <div class="about-card reveal">
+          <div class="card-row"><span class="ck">name</span><span class="cv">Harsha Vardhan Moguloju</span></div>
+          <div class="card-row"><span class="ck">based</span><span class="cv">Hyderabad, India 🇮🇳</span></div>
+          <div class="card-row"><span class="ck">degree</span><span class="cv">B.Tech CSE — SR University</span></div>
+          <div class="card-row"><span class="ck">graduating</span><span class="cv">May 2026</span></div>
+          <div class="card-row"><span class="ck">gpa</span><span class="cv accent-text">9.25 / 10</span></div>
+          <div class="card-row"><span class="ck">focus</span><span class="cv">Full-Stack + ML</span></div>
+          <div class="card-row status-row">
+            <span class="ck">status</span>
+            <span class="cv">
+              <span class="online-dot"></span>
+              open to work
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="section-wrap">
+      <div class="section-label">
+        <span class="label-num">02</span>
+        <span class="label-text">experience</span>
+      </div>
+      <div class="exp-timeline">
+
+        <div class="exp-item reveal">
+          <div class="exp-meta">
+            <span class="exp-date">2024 – 2025</span>
+            <div class="exp-dot"></div>
+          </div>
+          <div class="exp-content">
+            <div class="exp-header">
+              <h3>Infosys Springboard 6.0 Intern</h3>
+              <span class="exp-badge">Certified</span>
+            </div>
+            <div class="exp-company">Infosys Springboard — Remote</div>
+            <ul class="exp-bullets">
+              <li>Built <strong>EcoPackAI</strong> — an AI-powered sustainable packaging recommendation platform end-to-end</li>
+              <li>Trained Random Forest models on 600+ packaging materials and 15,000 real shipping orders</li>
+              <li>Delivered Flask REST API, interactive Chart.js BI dashboard, and a complete CI/CD pipeline on Render</li>
+            </ul>
+            <div class="exp-stack">
+              <span>Python</span><span>Flask</span><span>scikit-learn</span><span>PostgreSQL</span><span>Chart.js</span><span>GitHub Actions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item reveal">
+          <div class="exp-meta">
+            <span class="exp-date">Jun – Jul 2024</span>
+            <div class="exp-dot"></div>
+          </div>
+          <div class="exp-content">
+            <div class="exp-header">
+              <h3>Python Development Intern</h3>
+              <span class="exp-badge">Certified</span>
+            </div>
+            <div class="exp-company">Remote</div>
+            <ul class="exp-bullets">
+              <li>Automated cleaning and preprocessing of 10,000+ record datasets using Pandas, cutting data prep time by 30%</li>
+              <li>Optimized scikit-learn classification models via hyperparameter tuning and cross-validation — boosted accuracy by 8%</li>
+            </ul>
+            <div class="exp-stack">
+              <span>Python</span><span>Pandas</span><span>scikit-learn</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-skills">
+    <div class="section-wrap">
+      <div class="skills-marquee-wrap">
+        <div class="skills-marquee">
+          <div class="marquee-track" id="marqueeTrack">
+            <span>Python</span><span class="sep">·</span>
+            <span>React.js</span><span class="sep">·</span>
+            <span>FastAPI</span><span class="sep">·</span>
+            <span>Flask</span><span class="sep">·</span>
+            <span>scikit-learn</span><span class="sep">·</span>
+            <span>PostgreSQL</span><span class="sep">·</span>
+            <span>MySQL</span><span class="sep">·</span>
+            <span>JavaScript</span><span class="sep">·</span>
+            <span>HTML5</span><span class="sep">·</span>
+            <span>CSS3</span><span class="sep">·</span>
+            <span>Pandas</span><span class="sep">·</span>
+            <span>Git</span><span class="sep">·</span>
+            <span>GitHub Actions</span><span class="sep">·</span>
+            <span>AWS</span><span class="sep">·</span>
+            <span>Gemini Pro API</span><span class="sep">·</span>
+            <span>CI/CD</span><span class="sep">·</span>
+            <span>Machine Learning</span><span class="sep">·</span>
+            <span>REST APIs</span><span class="sep">·</span>
+            <!-- duplicate for seamless loop -->
+            <span>Python</span><span class="sep">·</span>
+            <span>React.js</span><span class="sep">·</span>
+            <span>FastAPI</span><span class="sep">·</span>
+            <span>Flask</span><span class="sep">·</span>
+            <span>scikit-learn</span><span class="sep">·</span>
+            <span>PostgreSQL</span><span class="sep">·</span>
+            <span>MySQL</span><span class="sep">·</span>
+            <span>JavaScript</span><span class="sep">·</span>
+            <span>HTML5</span><span class="sep">·</span>
+            <span>CSS3</span><span class="sep">·</span>
+            <span>Pandas</span><span class="sep">·</span>
+            <span>Git</span><span class="sep">·</span>
+            <span>GitHub Actions</span><span class="sep">·</span>
+            <span>AWS</span><span class="sep">·</span>
+            <span>Gemini Pro API</span><span class="sep">·</span>
+            <span>CI/CD</span><span class="sep">·</span>
+            <span>Machine Learning</span><span class="sep">·</span>
+            <span>REST APIs</span><span class="sep">·</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section-wrap">
+      <div class="section-label">
+        <span class="label-num">03</span>
+        <span class="label-text">projects</span>
+      </div>
+      <div class="projects-grid">
+
+        <!-- EcoPackAI — featured -->
+        <div class="proj-card proj-featured reveal">
+          <div class="proj-top">
+            <div class="proj-num">01</div>
+            <div class="proj-tags">
+              <span class="tag tag-infosys">✦ Infosys Springboard</span>
+              <span class="tag">ML + Full-Stack</span>
+            </div>
+          </div>
+          <h3 class="proj-title">EcoPackAI</h3>
+          <p class="proj-desc">
+            End-to-end AI-powered sustainable packaging recommendation platform built during Infosys Springboard 6.0 internship.
+            Trained Random Forest models on 600+ packaging materials and 15,000 real shipping orders.
+            Includes a Flask REST API, interactive BI dashboard powered by Chart.js, and full CI/CD pipeline deployed on Render.
+          </p>
+          <div class="proj-stack">
+            <span>Python</span><span>Flask</span><span>scikit-learn</span><span>PostgreSQL</span><span>Chart.js</span><span>GitHub Actions</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/harshmoguloju" target="_blank" class="plink">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- AI Career Coach -->
+        <div class="proj-card reveal">
+          <div class="proj-top">
+            <div class="proj-num">02</div>
+            <div class="proj-tags"><span class="tag">AI + Full-Stack</span></div>
+          </div>
+          <h3 class="proj-title">AI Career Coach</h3>
+          <p class="proj-desc">
+            Full-stack AI web app with secure auth, resume analysis, and mock interview simulation.
+            Uses Gemini Pro API with multi-layered prompt engineering for ATS compatibility feedback and STAR method coaching.
+          </p>
+          <div class="proj-stack">
+            <span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Gemini Pro</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/harshmoguloju" target="_blank" class="plink">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Shodshi -->
+        <div class="proj-card reveal">
+          <div class="proj-top">
+            <div class="proj-num">03</div>
+            <div class="proj-tags"><span class="tag">Web Design</span></div>
+          </div>
+          <h3 class="proj-title">Shodshi Luxury Interiors</h3>
+          <p class="proj-desc">
+            Complete digital identity for a luxury carpentry business — from zero. Led the full pipeline: UI/UX wireframing → design → development → deployment.
+            Generated the business's first real client inquiries within its first month live.
+          </p>
+          <div class="proj-stack">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>UI/UX</span>
+          </div>
+          <div class="proj-links">
+            <!-- UPDATE: replace # with actual live URL -->
+            <a href="#" target="_blank" class="plink">Live Demo ↗</a>
+          </div>
+        </div>
+
+        <!-- Heart Failure -->
+        <div class="proj-card reveal">
+          <div class="proj-top">
+            <div class="proj-num">04</div>
+            <div class="proj-tags"><span class="tag">Machine Learning</span></div>
+          </div>
+          <h3 class="proj-title">Heart Failure Prediction</h3>
+          <p class="proj-desc">
+            ML classifier using Random Forest on the UCI Heart Disease dataset. Feature engineering to isolate impactful clinical attributes.
+            Achieved 84% F1-score for high-risk patient classification — meaningful early cardiac risk detection.
+          </p>
+          <div class="proj-stack">
+            <span>Python</span><span>scikit-learn</span><span>Pandas</span><span>Random Forest</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/harshmoguloju" target="_blank" class="plink">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section">
+    <div class="section-wrap">
+      <div class="section-label">
+        <span class="label-num">04</span>
+        <span class="label-text">certifications</span>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card cert-featured reveal">
+          <div class="cert-glow"></div>
+          <div class="cert-icon-wrap">
+            <span class="cert-icon">◈</span>
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer-tag">Infosys Springboard</div>
+            <div class="cert-name">Springboard 6.0 — EcoPackAI</div>
+            <div class="cert-meta">Industry Internship · 2024 – 2025</div>
+          </div>
+          <div class="cert-status cert-status-gold">COMPLETED</div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon-wrap"><span class="cert-icon">☁</span></div>
+          <div class="cert-body">
+            <div class="cert-issuer-tag">Amazon Web Services</div>
+            <div class="cert-name">AWS Academy Cloud Foundations</div>
+            <div class="cert-meta">Nov 2024</div>
+          </div>
+          <div class="cert-status">VERIFIED</div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon-wrap"><span class="cert-icon">∑</span></div>
+          <div class="cert-body">
+            <div class="cert-issuer-tag">NPTEL — IIT</div>
+            <div class="cert-name">Theory of Computation</div>
+            <div class="cert-meta">Sep 2024</div>
+          </div>
+          <div class="cert-status">VERIFIED</div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon-wrap"><span class="cert-icon">⬡</span></div>
+          <div class="cert-body">
+            <div class="cert-issuer-tag">CISCO Networking Academy</div>
+            <div class="cert-name">Introduction to Networks</div>
+            <div class="cert-meta">Mar 2024</div>
+          </div>
+          <div class="cert-status">VERIFIED</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="section-wrap">
+      <div class="section-label">
+        <span class="label-num">05</span>
+        <span class="label-text">contact</span>
+      </div>
+      <div class="contact-inner">
+        <div class="contact-heading reveal">
+          <h2>Let's build<br><em>something.</em></h2>
+          <p>Open to internships, full-time roles, freelance, and collaborations.</p>
+        </div>
+        <div class="contact-links reveal">
+          <a href="mailto:harshavardhanmoguloju27@gmail.com" class="clink">
+            <span class="clink-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <span class="clink-text">harshavardhanmoguloju27@gmail.com</span>
+            <span class="clink-arrow">↗</span>
+          </a>
+          <!-- UPDATE: replace with actual LinkedIn URL -->
+          <a href="https://www.linkedin.com/in/harsha-vardhan-moguloju" target="_blank" class="clink">
+            <span class="clink-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </span>
+            <span class="clink-text">LinkedIn</span>
+            <span class="clink-arrow">↗</span>
+          </a>
+          <!-- UPDATE: replace with actual GitHub URL -->
+          <a href="https://github.com/harshmoguloju" target="_blank" class="clink">
+            <span class="clink-icon">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            </span>
+            <span class="clink-text">GitHub</span>
+            <span class="clink-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-name">Harsha Vardhan Moguloju © 2025</span>
+      <span class="footer-built">built with HTML · CSS · JS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
